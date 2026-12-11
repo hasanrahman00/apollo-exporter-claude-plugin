@@ -8,14 +8,7 @@ This plugin connects Claude Code to the [Apollo Exporter MCP server](https://mcp
 
 You need an Apollo Exporter account and an API key: [dashboard.apolloexporter.com](https://dashboard.apolloexporter.com) → **Developers** → **API keys** → **Create key**. Make one key just for Claude, so you can revoke it on its own.
 
-In a terminal:
-
-```
-claude plugin marketplace add hasanrahman00/apollo-exporter-claude-plugin
-claude plugin install apollo-exporter@apollo-exporter
-```
-
-Or inside Claude Code:
+Start Claude Code (`claude`) and run:
 
 ```
 /plugin marketplace add hasanrahman00/apollo-exporter-claude-plugin
@@ -23,6 +16,12 @@ Or inside Claude Code:
 ```
 
 Claude Code asks for your API key once and keeps it in your system's secure storage, never in a settings file. Run `/mcp` to check that `apollo-exporter` is connected.
+
+Prefer no plugin? Add the server directly, with your key in place of `YOUR_API_KEY`:
+
+```
+claude mcp add --transport http apollo-exporter https://api.apolloexporter.com/mcp --header "Authorization: Bearer YOUR_API_KEY"
+```
 
 ## Try it
 
@@ -43,11 +42,11 @@ Counting and splitting are free. Exports cost credits per row (1 credit = $0.003
 
 ## Change or remove the key
 
-Revoke a key at any time in the dashboard (Developers → API keys). To give the plugin a new key, uninstall and install it again:
+Revoke a key at any time in the dashboard (Developers → API keys). To give the plugin a new key, uninstall it and install it again inside Claude Code:
 
 ```
-claude plugin uninstall apollo-exporter@apollo-exporter
-claude plugin install apollo-exporter@apollo-exporter
+/plugin uninstall apollo-exporter@apollo-exporter
+/plugin install apollo-exporter@apollo-exporter
 ```
 
 ## Help

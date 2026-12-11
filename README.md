@@ -55,5 +55,6 @@ claude plugin install apollo-exporter@apollo-exporter
 - Docs: [mcp.apolloexporter.com](https://mcp.apolloexporter.com)
 - Troubleshooting: [mcp.apolloexporter.com/troubleshooting](https://mcp.apolloexporter.com/troubleshooting)
 - Support: [support@apolloexporter.com](mailto:support@apolloexporter.com)
+- Privacy: [apolloexporter.com/privacy](https://apolloexporter.com/privacy)
 
 Apollo Exporter is an independent product of Talvexio LLC and is not affiliated with or endorsed by Apollo.io.

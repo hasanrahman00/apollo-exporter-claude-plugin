@@ -8,6 +8,7 @@
     "url": "https://apolloexporter.com"
   },
   "homepage": "https://mcp.apolloexporter.com",
+  "privacyPolicyUrl": "https://apolloexporter.com/privacy",
   "repository": "https://github.com/hasanrahman00/apollo-exporter-claude-plugin",
   "license": "MIT",
   "keywords": ["apollo", "lead generation", "csv export", "b2b data", "emails", "sales prospecting", "mcp"],

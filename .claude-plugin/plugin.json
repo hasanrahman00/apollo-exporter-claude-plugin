@@ -1,0 +1,32 @@
+{
+  "name": "apollo-exporter",
+  "version": "1.0.0",
+  "description": "Export Apollo.io people and company searches to CSV from Claude: live counts, splitting searches over 12,000 results, exports with emails and phone numbers, reading rows and CSV download links. Uses your Apollo Exporter account and credits.",
+  "author": {
+    "name": "Apollo Exporter",
+    "email": "support@apolloexporter.com",
+    "url": "https://apolloexporter.com"
+  },
+  "homepage": "https://mcp.apolloexporter.com",
+  "repository": "https://github.com/hasanrahman00/apollo-exporter-claude-plugin",
+  "license": "MIT",
+  "keywords": ["apollo", "lead generation", "csv export", "b2b data", "emails", "sales prospecting", "mcp"],
+  "userConfig": {
+    "api_key": {
+      "type": "string",
+      "title": "Apollo Exporter API key",
+      "description": "Your ae_live_ key from dashboard.apolloexporter.com → Developers → API keys. Create one key for Claude so you can revoke it on its own.",
+      "required": true,
+      "sensitive": true
+    }
+  },
+  "mcpServers": {
+    "apollo-exporter": {
+      "type": "http",
+      "url": "https://api.apolloexporter.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${user_config.api_key}"
+      }
+    }
+  }
+}

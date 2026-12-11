@@ -1,0 +1,23 @@
+{
+  "name": "apollo-exporter",
+  "owner": {
+    "name": "Apollo Exporter",
+    "email": "support@apolloexporter.com"
+  },
+  "metadata": {
+    "description": "The Apollo Exporter plugin for Claude Code.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "apollo-exporter",
+      "source": "./",
+      "description": "Export Apollo.io people and company searches to CSV from Claude, with emails and phone numbers.",
+      "version": "1.0.0",
+      "author": { "name": "Apollo Exporter", "email": "support@apolloexporter.com" },
+      "homepage": "https://mcp.apolloexporter.com",
+      "category": "sales",
+      "keywords": ["apollo", "lead generation", "csv export", "emails", "mcp"]
+    }
+  ]
+}
